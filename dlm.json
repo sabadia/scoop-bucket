@@ -1,19 +1,19 @@
 {
-    "version": "0.9.1",
+    "version": "0.9.2",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/sabadia/dlm-server/releases/download/v0.9.1/dlm_0.9.1_windows_amd64.zip",
+            "url": "https://github.com/sabadia/dlm-server/releases/download/v0.9.2/dlm_0.9.2_windows_amd64.zip",
             "bin": [
                 "dlm.exe"
             ],
-            "hash": "129b8b1f93118a64ff5e600593e1552297f9e5c2583955a1b77bc4d2a616a8e8"
+            "hash": "dc999b1ec294311ab62ad2d5dcaa590019f167790baf37ec8b56d7c0e5457c69"
         },
         "arm64": {
-            "url": "https://github.com/sabadia/dlm-server/releases/download/v0.9.1/dlm_0.9.1_windows_arm64.zip",
+            "url": "https://github.com/sabadia/dlm-server/releases/download/v0.9.2/dlm_0.9.2_windows_arm64.zip",
             "bin": [
                 "dlm.exe"
             ],
-            "hash": "2e41058cd60cf6309dc2fbbb223b992a81ed016124aada06e638b1d6376ce698"
+            "hash": "f1d7208f18be318f91e883db961ceb5edde35d20b020e0df3eeb14717ec0c23e"
         }
     },
     "homepage": "https://github.com/sabadia/dlm-server",
